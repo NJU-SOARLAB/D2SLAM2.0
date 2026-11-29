@@ -86,11 +86,21 @@ Expanding beyond decentralized aerial swarms, D²SLAM 2.0 includes dedicated pla
 
 > **开源计划**：代码整理、文档与容器镜像打包正在进行中，**预计于 2026 年底在本仓库正式开源**。欢迎 Star / Watch 关注发布动态。
 
+### 全栈闭环架构（SOARLAB Space Open-Source Stack）
+
+<p align="center">
+  <img src="assets/space-stack-architecture-zh.png" alt="AI Agent 驱动的空间机器人全栈闭环架构图" width="920">
+</p>
+
 ---
 
 <a id="soarlab-space-open-source-stack"></a>
 
 ## SOARLAB Space Open-Source Stack (Late 2026)
+
+<p align="center">
+  <img src="assets/space-stack-architecture-en.png" alt="AI-Agent-Driven Space-Robot Stack Architecture (English)" width="920">
+</p>
 
 > Full stack overview page / 开源全景页: [**www.soar-lab.org/space-stack/**](https://www.soar-lab.org/space-stack/) · [**中文版**](https://www.soar-lab.org/zh/space-stack/)
 
